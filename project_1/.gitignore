@@ -3,5 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 reports/*.html
 .virtual_documents
-exercise_project_1_report_regression.ipynb
 report.ipynb
+report_tools.py
