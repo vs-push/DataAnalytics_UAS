@@ -1,0 +1,4 @@
+github: https://github.com/vs-push/DataAnalytics_UAS 
+
+regression: https://www.kaggle.com/datasets/dansbecker/melbourne-housing-snapshot
+classification: https://www.kaggle.com/datasets/shivasingh4945/student-social-media-and-mental-health-impact
